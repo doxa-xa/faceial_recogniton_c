@@ -1,0 +1,1 @@
+C:\Users\ctodo\Documents\face_rec\Scripts\activate & cd C:\Users\ctodo\Documents\face_rec\web-app-amusement-park & cd npm start & cd viva-tours-face-analysis\facial-analysis & uvicorn api_main:app --host 0.0.0.0 --port 8000

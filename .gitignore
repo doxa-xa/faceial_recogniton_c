@@ -1,0 +1,7 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+AQUAPARK_PHOTOS/
+Lib/
+pic_source/
+Scripts/
+web-app-amusement-park/node_modules/
+web-app-amusement-park-backend/node_modules/
